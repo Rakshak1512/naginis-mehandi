@@ -9,8 +9,7 @@ import ServicesSection  from './sections/ServicesSection.jsx';
 import MehendiSection   from './sections/MehendiSection.jsx';
 import MakeupSection    from './sections/MakeupSection.jsx';
 import HairstylesSection from './sections/HairstylesSection.jsx';
-import GallerySection   from './sections/GallerySection.jsx';
-import SignatureSection from './sections/SignatureSection.jsx';
+import InstagramSection from './sections/InstagramSection.jsx';
 import ReviewsSection   from './sections/ReviewsSection.jsx';
 import ContactSection   from './sections/ContactSection.jsx';
 import CTASection       from './sections/CTASection.jsx';
@@ -28,8 +27,7 @@ export default function App() {
         <MehendiSection />
         <MakeupSection />
         <HairstylesSection />
-        <GallerySection />
-        <SignatureSection />
+        <InstagramSection />
         <ReviewsSection />
         <ContactSection />
         <CTASection />

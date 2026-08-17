@@ -10,6 +10,8 @@ export const BUSINESS = {
   rating: "5.0",
   reviewCount: 6,
   directionsUrl: "https://www.google.com/maps/dir/?api=1&destination=31+9th+Cross+Rd+Chowdeshwari+Nagar+Muniswara+Nagar+Hegganahalli+Bengaluru+Karnataka+560058",
+  instagram: "https://www.instagram.com/makeover_by_naginithanesh/",
+  instagramHandle: "@MAKEOVER_BY_NAGINITHANESH",
 };
 
 export const NAV_LINKS = [
@@ -19,7 +21,7 @@ export const NAV_LINKS = [
   { label: "Mehendi",   href: "#mehendi" },
   { label: "Makeup",    href: "#makeup" },
   { label: "Hairstyles",href: "#hairstyles" },
-  { label: "Gallery",   href: "#gallery" },
+  { label: "Instagram", href: "#instagram" },
   { label: "Reviews",   href: "#reviews" },
   { label: "Contact",   href: "#contact" },
 ];
